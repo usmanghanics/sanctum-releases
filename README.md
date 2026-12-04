@@ -30,5 +30,6 @@ Sanctum checks this page for new versions by itself and offers them in the app.
 
 ## Model files
 
-The `model-1` release holds files the app downloads by itself on first start. They are built with
-Llama; see the `LICENSE`, `USE_POLICY.md` and `NOTICE` files in that release.
+The `model-1` release holds the classifier model's files, which the installers download while
+installing. They are built with Llama; see the `LICENSE`, `USE_POLICY.md` and `NOTICE` files in that
+release.
