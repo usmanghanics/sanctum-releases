@@ -1,6 +1,6 @@
 # Sanctum
 
-Installers for Sanctum.
+Sanctum checks what AI agents do on your computer before it happens.
 
 Download the newest version from **[Releases](https://github.com/usmanghanics/sanctum-releases/releases/latest)**:
 
@@ -11,8 +11,8 @@ Download the newest version from **[Releases](https://github.com/usmanghanics/sa
 | Ubuntu, Debian and similar (64-bit) | `Sanctum_<version>_amd64.deb` |
 | Fedora and similar (64-bit) | `Sanctum-<version>-1.x86_64.rpm` |
 
-The installer downloads Sanctum's classifier model (about 186 MB) before installing anything, so
-it needs an internet connection. If the download stops, it can continue where it stopped.
+The installer downloads Sanctum's model (about 186 MB) before installing anything, so it needs an
+internet connection. If the download stops, installing again continues where it stopped.
 
 On Linux, install from a terminal to see the download's progress:
 
@@ -21,15 +21,12 @@ sudo apt install ./Sanctum_<version>_amd64.deb      # Ubuntu, Debian
 sudo dnf install ./Sanctum-<version>-1.x86_64.rpm   # Fedora
 ```
 
-Sanctum checks this page for new versions by itself and offers them in the app.
+Sanctum offers new versions in the app.
 
-## Files in this repository
+- [Privacy Policy](PRIVACY.md)
+- [Terms of Use](TERMS.md)
 
-- `latest.json`: the newest version, its notes, and each installer's address and SHA-256 checksum.
-- `latest.json.sig`: its signature. The app ignores a `latest.json` whose signature does not match.
+Sanctum's model is built with Llama. Its licence, use policy and notice are published with the
+model files.
 
-## Model files
-
-The `model-1` release holds the classifier model's files, which the installers download while
-installing. They are built with Llama; see the `LICENSE`, `USE_POLICY.md` and `NOTICE` files in that
-release.
+© 2026 Usman Ghani and Rayan Badar. All rights reserved.
