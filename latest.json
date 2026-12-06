@@ -1,0 +1,27 @@
+{
+  "version": "0.3.0",
+  "date": "2026-12-06",
+  "notes": "The installer now sets up everything Sanctum needs and can try again if the connection drops. Sanctum now tells you about new versions. Packages for Ubuntu, Debian and Fedora, light and dark themes, and fixes.",
+  "installers": {
+    "macos": {
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.3.0/Sanctum-0.3.0.pkg",
+      "sha256": "06490453682b7b1c629f6ca47c3472dc040be794e71b29ce93eba54e385e11c7",
+      "size": 71825167
+    },
+    "windows": {
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.3.0/Sanctum_0.3.0_x64-setup.exe",
+      "sha256": "f899f635035b9c68796b7cbcd90235e7f6634bb0a15d4426bd7c1a76408723ad",
+      "size": 18322159
+    },
+    "linux-deb": {
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.3.0/Sanctum_0.3.0_amd64.deb",
+      "sha256": "90f885cb43e1841b817d98cc674ef1bb609b8cb33a5ebb78145025d54c3ba57d",
+      "size": 29713090
+    },
+    "linux-rpm": {
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.3.0/Sanctum-0.3.0-1.x86_64.rpm",
+      "sha256": "a24acab29345e7ecba1616be37acf2c94e574947b3ba2d3d096910e00db8b9f9",
+      "size": 29719982
+    }
+  }
+}
