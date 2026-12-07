@@ -3,6 +3,8 @@
 Sanctum checks what AI agents do on your computer before it happens. It protects Claude Code and
 Codex today. Cursor, Gemini CLI, GitHub Copilot CLI and Antigravity are coming soon.
 
+Website: **[getsanctum.vercel.app](https://getsanctum.vercel.app)**
+
 Download the newest version from **[Releases](https://github.com/usmanghanics/sanctum-releases/releases/latest)**:
 
 | System | File |
