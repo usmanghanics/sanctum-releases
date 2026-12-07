@@ -6,7 +6,7 @@ These terms apply when you install or use Sanctum. By installing or using it, yo
 
 ## 1. What Sanctum is
 
-Sanctum checks what AI agents do on your computer and stops or asks about actions that look harmful. It lowers risk; it cannot catch everything. You remain responsible for the agents you run, the actions you allow, and your own backups and security.
+Sanctum checks what AI agents do on your computer and stops or asks about actions that look harmful. It lowers risk, but it cannot catch everything. You remain responsible for the agents you run, the actions you allow, and your own backups and security.
 
 ## 2. Your licence
 
@@ -16,9 +16,9 @@ Sanctum is the work of Usman Ghani and Rayan Badar. You may install and use this
 
 You may not, and may not help others to:
 
-- copy, modify, distribute, sell, rent, lend or sublicense Sanctum, except for the installers as published here;
-- decompile, disassemble or reverse engineer Sanctum, or try to obtain its source code, except where the law allows this despite this term;
-- remove or change any notice, or get around any protection Sanctum uses, including the signatures on its updates;
+- copy, modify, distribute, sell, rent, lend or sublicense Sanctum, except for the installers as published here
+- decompile, disassemble or reverse engineer Sanctum, or try to obtain its source code, except where the law allows this despite this term
+- remove or change any notice, or get around any protection Sanctum uses, including the signatures on its updates
 - use Sanctum in breach of any law or of anyone else's rights.
 
 ## 4. Other components
@@ -47,7 +47,7 @@ This licence ends automatically if you break these terms. You may end it at any 
 
 ## 10. Law
 
-These terms are governed by the laws of Pakistan, and the courts of Pakistan have jurisdiction over any dispute about them. Nothing in these terms takes away rights that the law where you live gives you and does not allow to be taken away; if any part of these terms cannot be enforced, the rest still applies.
+These terms are governed by the laws of Pakistan, and the courts of Pakistan have jurisdiction over any dispute about them. Nothing in these terms takes away rights that the law where you live gives you and does not allow to be taken away. If any part of these terms cannot be enforced, the rest still applies.
 
 ## 11. Changes
 

@@ -22,18 +22,18 @@ The log and settings stay until you remove them. Uninstalling Sanctum from its S
 1. **Installing.** The installer downloads Sanctum's model files from GitHub. As with any download, GitHub receives your IP address. GitHub's own privacy statement applies.
 2. **Updates.** The app downloads a small file from GitHub that names the newest version. It sends no information about you or your computer. New versions also download from GitHub, and only when you choose to install them.
 3. **A second opinion (optional, off unless you set it up).** You may choose a model to give a second opinion on actions Sanctum flags as high impact. For each such action, Sanctum then sends that model:
-   - the agent's and the project's names;
-   - your recent requests to the agent;
-   - the action;
-   - what Sanctum understood it to do and why it was flagged;
+   - the agent's and the project's names
+   - your recent requests to the agent
+   - the action
+   - what Sanctum understood it to do and why it was flagged
    - a short summary of the session.
 
    Secrets it recognises, such as keys and passwords, are removed first, and long text is shortened. Where this goes depends on your choice. With Anthropic's Claude, it goes to Anthropic under your own account and Anthropic's terms. With your company's gateway, it goes to that gateway. With a model running on your own computer, nothing leaves it. Your API key is kept in your system's secure storage (the Keychain on macOS).
 4. **Your organisation (only if it enrols your computer).** If your organisation connects your computer to its Sanctum Console, Sanctum sends that console:
-   - your computer's name and operating system, and Sanctum's version;
-   - whether each agent is protected or paused;
-   - whether the activity log is intact;
-   - daily counts;
+   - your computer's name and operating system, and Sanctum's version
+   - whether each agent is protected or paused
+   - whether the activity log is intact
+   - daily counts
    - a summary of each decision: the agent, a description of the action, the decision, its reason and the rules involved.
 
    Your organisation runs that console, not Sanctum's developers. Its own policies govern what it does with this information.
