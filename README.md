@@ -1,6 +1,7 @@
 # Sanctum
 
-Sanctum checks what AI agents do on your computer before it happens.
+Sanctum checks what AI agents do on your computer before it happens. It protects Claude Code and
+Codex today; Cursor, Gemini CLI, GitHub Copilot CLI and Antigravity are coming soon.
 
 Download the newest version from **[Releases](https://github.com/usmanghanics/sanctum-releases/releases/latest)**:
 
@@ -25,6 +26,7 @@ Sanctum offers new versions in the app.
 
 - [Privacy Policy](PRIVACY.md)
 - [Terms of Use](TERMS.md)
+- Contact: [usmanghanics.dev@gmail.com](mailto:usmanghanics.dev@gmail.com)
 
 Sanctum's model is built with Llama. Its licence, use policy and notice are published with the
 model files.

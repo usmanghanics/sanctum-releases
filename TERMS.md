@@ -1,6 +1,6 @@
 # Terms of Use
 
-Last updated: 6 December 2026
+Last updated: 7 December 2026
 
 These terms apply when you install or use Sanctum. By installing or using it, you agree to them. If you use Sanctum for an organisation, you agree on its behalf and confirm that you may do so.
 
@@ -47,7 +47,7 @@ This licence ends automatically if you break these terms. You may end it at any 
 
 ## 10. Law
 
-These terms are governed by the laws of Pakistan.
+These terms are governed by the laws of Pakistan, and the courts of Pakistan have jurisdiction over any dispute about them. Nothing in these terms takes away rights that the law where you live gives you and does not allow to be taken away; if any part of these terms cannot be enforced, the rest still applies.
 
 ## 11. Changes
 
@@ -55,4 +55,4 @@ These terms may change. The new version will be published here with a new date. 
 
 ## Contact
 
-The developers, Usman Ghani and Rayan Badar, through [github.com/usmanghanics](https://github.com/usmanghanics).
+The developers, Usman Ghani and Rayan Badar: [usmanghanics.dev@gmail.com](mailto:usmanghanics.dev@gmail.com).

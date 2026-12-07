@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 6 December 2026
+Last updated: 7 December 2026
 
 Sanctum is software that runs on your computer and checks what AI agents do there before it happens. This policy explains what information Sanctum handles, where it is kept, and when anything leaves your computer.
 
@@ -60,4 +60,4 @@ If this policy changes, this page will change with it and show a new date. Chang
 
 ## Contact
 
-Questions about this policy: the developers, Usman Ghani and Rayan Badar, through [github.com/usmanghanics](https://github.com/usmanghanics).
+Questions about this policy, or about information Sanctum handles: the developers, Usman Ghani and Rayan Badar, at [usmanghanics.dev@gmail.com](mailto:usmanghanics.dev@gmail.com).
