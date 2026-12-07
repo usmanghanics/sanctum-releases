@@ -24,7 +24,7 @@ sudo apt install ./Sanctum_<version>_amd64.deb      # Ubuntu, Debian
 sudo dnf install ./Sanctum-<version>-1.x86_64.rpm   # Fedora
 ```
 
-Sanctum offers new versions in the app.
+Sanctum checks for new versions every hour and installs them from the app, then reopens by itself.
 
 - [Privacy Policy](PRIVACY.md)
 - [Terms of Use](TERMS.md)

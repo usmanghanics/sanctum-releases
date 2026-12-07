@@ -1,27 +1,27 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "date": "2026-12-07",
-  "notes": "Uninstalling on Windows now removes everything. On Windows and Linux the island stays out of sight until Sanctum needs you. Fixes.",
+  "notes": "Updates now install by themselves and reopen Sanctum. Uninstalling removes everything on Mac, Windows and Linux. Fixes.",
   "installers": {
     "macos": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.4.1/Sanctum-0.4.1.pkg",
-      "sha256": "93566829e8a488d46e7eb0e364d44a827c9a0265d994327e6bd670090094c4c2",
-      "size": 72367647
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.4.2/Sanctum-0.4.2.pkg",
+      "sha256": "b2960dd8fdf5952f17397269b2a48ace1c4bc1e52f5d5c4ef0fc4b3d2ec3a117",
+      "size": 67174533
     },
     "windows": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.4.1/Sanctum_0.4.1_x64-setup.exe",
-      "sha256": "9d32bebe022d6ee73cf68315cd89c7efa2a0f16397d9ec5efe83413e0a52d2de",
-      "size": 18531376
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.4.2/Sanctum_0.4.2_x64-setup.exe",
+      "sha256": "09fcf9e638e58b270333904b62effd43fbe4d8e2a39c86f4f2f0c0399147bc21",
+      "size": 17207060
     },
     "linux-deb": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.4.1/Sanctum_0.4.1_amd64.deb",
-      "sha256": "c332fd9de1af6f9d9bdcc8a4ecef8bf5b189e65c071d3802d1d1578558063356",
-      "size": 29994410
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.4.2/Sanctum_0.4.2_amd64.deb",
+      "sha256": "a107b5fad8a4dce9b0907acb13f949a7dbd2a1dca618a7df514d495ca63dfbdb",
+      "size": 27879260
     },
     "linux-rpm": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.4.1/Sanctum-0.4.1-1.x86_64.rpm",
-      "sha256": "288923301123a1a3f4da8a5bc61b366fb5c38bc70f1e023d340f036d52816344",
-      "size": 30003034
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.4.2/Sanctum-0.4.2-1.x86_64.rpm",
+      "sha256": "f89727b0f108363340edd7a0a9a61381826618fb599cc5482eb7cdc6d116283e",
+      "size": 27886913
     }
   }
 }
