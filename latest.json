@@ -1,27 +1,27 @@
 {
-  "version": "0.5.0",
+  "version": "0.5.1",
   "date": "2026-12-08",
-  "notes": "Updates now download first, then install when you choose and reopen Sanctum. Windows updates no longer uninstall the app first. On Linux the island sits under the top bar. You can install Sanctum from a terminal. Fixes.",
+  "notes": "Mac updates install from inside Sanctum again. On a Mac with 0.4.2 or 0.5.0, if Install now stops, open the installer in Downloads once.",
   "installers": {
     "macos": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.5.0/Sanctum-0.5.0.pkg",
-      "sha256": "282434e61cf374ce704920108e3817817faadfa3060459874b42fa02c5abe35f",
-      "size": 67308830
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.5.1/Sanctum-0.5.1.pkg",
+      "sha256": "4766eeb734d6ca81aa32718ccd0b46a4f8bd728444d2d2000569233d840898e5",
+      "size": 67311912
     },
     "windows": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.5.0/Sanctum_0.5.0_x64-setup.exe",
-      "sha256": "33849fdf4e45623d42897b936dfe38c079bc08ac0a1c1e040a314c99b9b9b432",
-      "size": 17273904
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.5.1/Sanctum_0.5.1_x64-setup.exe",
+      "sha256": "cf852705d54678f428ea55f5ffaf7b181b4f717527c058c1c22502a6fe89d277",
+      "size": 17268874
     },
     "linux-deb": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.5.0/Sanctum_0.5.0_amd64.deb",
-      "sha256": "96a801b0576bf55aad1f95be150eaef3e04f3b3125974625aa22db3ea8be0e21",
-      "size": 27934420
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.5.1/Sanctum_0.5.1_amd64.deb",
+      "sha256": "8749fad2bf10072ee08fa86eb73ebdb2b826f5a3f1f73b20dfeee4f4927fba63",
+      "size": 27934650
     },
     "linux-rpm": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.5.0/Sanctum-0.5.0-1.x86_64.rpm",
-      "sha256": "050930c5cbdf70fd80ac2657444cbed59c23e3a619f40235e6c4cb6057ae6113",
-      "size": 27942762
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.5.1/Sanctum-0.5.1-1.x86_64.rpm",
+      "sha256": "7cd301cc88689fcc6dc6540b946cd448a41bcb3eef07052f25972a4b53a2ea38",
+      "size": 27942417
     }
   }
 }
