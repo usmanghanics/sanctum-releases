@@ -5,7 +5,7 @@ Codex today. Cursor, Gemini CLI, GitHub Copilot CLI and Antigravity are coming s
 
 ## Download
 
-Get Sanctum from the website: **[getsanctum.vercel.app](https://getsanctum.vercel.app/download)**
+Get Sanctum from the website: **[sanctumfyp.vercel.app](https://sanctumfyp.vercel.app/download)**
 
 Or download the newest version from **[Releases](https://github.com/usmanghanics/sanctum-releases/releases/latest)**:
 
@@ -21,8 +21,8 @@ Or download the newest version from **[Releases](https://github.com/usmanghanics
 | System | Command |
 |---|---|
 | macOS with Homebrew | `brew trust usmanghanics/sanctum && brew install --cask usmanghanics/sanctum/sanctum` |
-| macOS and Linux | `curl -fsSL https://getsanctum.vercel.app/install.sh \| sh` |
-| Windows (PowerShell) | `irm https://getsanctum.vercel.app/install.ps1 \| iex` |
+| macOS and Linux | `curl -fsSL https://sanctumfyp.vercel.app/install.sh \| sh` |
+| Windows (PowerShell) | `irm https://sanctumfyp.vercel.app/install.ps1 \| iex` |
 
 macOS with Homebrew:
 
@@ -37,13 +37,13 @@ come through Sanctum itself.
 macOS, Ubuntu, Debian and Fedora:
 
 ```
-curl -fsSL https://getsanctum.vercel.app/install.sh | sh
+curl -fsSL https://sanctumfyp.vercel.app/install.sh | sh
 ```
 
 Windows, in PowerShell:
 
 ```
-irm https://getsanctum.vercel.app/install.ps1 | iex
+irm https://sanctumfyp.vercel.app/install.ps1 | iex
 ```
 
 The scripts download the newest installer from this page, check its SHA-256 against Sanctum's
