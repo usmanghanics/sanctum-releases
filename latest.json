@@ -1,27 +1,27 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "date": "2026-12-09",
-  "notes": "Installs you can stop and run again, the island fixed on Linux, and agents shown as not installed when Sanctum cannot find them.",
+  "notes": "The light on the island's edge now follows its curves.",
   "installers": {
     "macos": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.0/Sanctum-0.6.0.pkg",
-      "sha256": "aa6072930bc04955368c10f39fd37441e87cf85c0828aef6c3b50b7187e097fe",
-      "size": 67348865
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.1/Sanctum-0.6.1.pkg",
+      "sha256": "7516a23b0b3cf35ff3f8bffc1a93d245769c8da793829d19c0db7363f80506f1",
+      "size": 67348873
     },
     "windows": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.0/Sanctum_0.6.0_x64-setup.exe",
-      "sha256": "f9451e8126e5218dd79dc5dec089f9e159ad9cde43bfd1a17e5b81d08dcecf48",
-      "size": 17276947
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.1/Sanctum_0.6.1_x64-setup.exe",
+      "sha256": "272540e02bba737494bc30235d685c7bcb98eae23e4e85e6a522d8a7480ac01e",
+      "size": 17284280
     },
     "linux-deb": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.0/Sanctum_0.6.0_amd64.deb",
-      "sha256": "448202bfed2b847cf742c22d762f96c1d7a4cfd38968dbe730ffa7df5ccfb866",
-      "size": 27948176
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.1/Sanctum_0.6.1_amd64.deb",
+      "sha256": "081b1bde4c5623e79c4bc2230ab393ba7a32154c0bac882d8e599a8148171fa5",
+      "size": 27948086
     },
     "linux-rpm": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.0/Sanctum-0.6.0-1.x86_64.rpm",
-      "sha256": "19179c705397dccfc9273ff9ef26dd653dfde601a9b3dc6b552f23dbc0243338",
-      "size": 27954849
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.1/Sanctum-0.6.1-1.x86_64.rpm",
+      "sha256": "f612e138d62d50bb6ba337d89f148dcd0142ce223cc0e75d2d089785951f9478",
+      "size": 27955304
     }
   }
 }
