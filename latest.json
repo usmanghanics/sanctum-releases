@@ -1,27 +1,27 @@
 {
-  "version": "0.6.2",
+  "version": "0.6.3",
   "date": "2026-12-10",
-  "notes": "Silent Windows installs finish in moments. The app downloads the model when it first opens.",
+  "notes": "Rayan Badar's new photo on the About page, and lighter images throughout the app.",
   "installers": {
     "macos": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.2/Sanctum-0.6.2.pkg",
-      "sha256": "820e9bbaa54990f638a44f595bebaecc2e5375af2479e23c7a54f987aaa3299f",
-      "size": 67350119
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.3/Sanctum-0.6.3.pkg",
+      "sha256": "97fcf62f493d31019773c7fbc4b5cfd7a3a2df0a3f8b186eb5349b815f273eb7",
+      "size": 67160732
     },
     "windows": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.2/Sanctum_0.6.2_x64-setup.exe",
-      "sha256": "2d5d034614f67758c5fe4b23957cfc11819007864799753705afdf9948ef8ab1",
-      "size": 17285186
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.3/Sanctum_0.6.3_x64-setup.exe",
+      "sha256": "8ad980870d4ba98a1d4812463789e9b9bfc98d5e0c44078c8b56ddf4ce7e35bc",
+      "size": 17192305
     },
     "linux-deb": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.2/Sanctum_0.6.2_amd64.deb",
-      "sha256": "b311c02d204dcd391538846c45c53d87fa535fb81108c5f387e2cf7a319ec9c3",
-      "size": 27948526
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.3/Sanctum_0.6.3_amd64.deb",
+      "sha256": "472f482985b2771b8341c9f05f37f6ed5e1934d167f908371bd05437abbb4f3a",
+      "size": 27851034
     },
     "linux-rpm": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.2/Sanctum-0.6.2-1.x86_64.rpm",
-      "sha256": "16b6e27b35e36d28a764050e59bf9337a42d0e8a176726ce5762936b2b79c820",
-      "size": 27955849
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.3/Sanctum-0.6.3-1.x86_64.rpm",
+      "sha256": "df3ed9671ce9f587ee2a70c78005186e71f0ae5f79f4487b047b1447853badc4",
+      "size": 27860380
     }
   }
 }
