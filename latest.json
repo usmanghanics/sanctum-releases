@@ -1,27 +1,27 @@
 {
-  "version": "0.6.3",
-  "date": "2026-12-10",
-  "notes": "Rayan Badar's new photo on the About page, and lighter images throughout the app.",
+  "version": "0.7.0",
+  "date": "2026-12-17",
+  "notes": "Sanctum's AI now decides actions the rules do not cover, skills and plugins are checked, and a site you no longer trust can be revoked everywhere.",
   "installers": {
     "macos": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.3/Sanctum-0.6.3.pkg",
-      "sha256": "97fcf62f493d31019773c7fbc4b5cfd7a3a2df0a3f8b186eb5349b815f273eb7",
-      "size": 67160732
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.7.0/Sanctum-0.7.0.pkg",
+      "sha256": "271b1501672d03a9a62fa833499a780295babf7ce19b373cdcdc1aaf210aaf04",
+      "size": 68063344
     },
     "windows": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.3/Sanctum_0.6.3_x64-setup.exe",
-      "sha256": "8ad980870d4ba98a1d4812463789e9b9bfc98d5e0c44078c8b56ddf4ce7e35bc",
-      "size": 17192305
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.7.0/Sanctum_0.7.0_x64-setup.exe",
+      "sha256": "29bb5a1d1dfdff1d6ec2f220b87d117a3c81348e27130d52ca3d9116c358040f",
+      "size": 17489184
     },
     "linux-deb": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.3/Sanctum_0.6.3_amd64.deb",
-      "sha256": "472f482985b2771b8341c9f05f37f6ed5e1934d167f908371bd05437abbb4f3a",
-      "size": 27851034
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.7.0/Sanctum_0.7.0_amd64.deb",
+      "sha256": "81051a78716699844fed229788fff904bcf23184b9bc325e91f4226f69eebb02",
+      "size": 28253302
     },
     "linux-rpm": {
-      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.6.3/Sanctum-0.6.3-1.x86_64.rpm",
-      "sha256": "df3ed9671ce9f587ee2a70c78005186e71f0ae5f79f4487b047b1447853badc4",
-      "size": 27860380
+      "url": "https://github.com/usmanghanics/sanctum-releases/releases/download/v0.7.0/Sanctum-0.7.0-1.x86_64.rpm",
+      "sha256": "94808b20f0bf27fa35f624758d0ff1fb3dc90065ec73be5cb7065f97eb3a29d8",
+      "size": 28259840
     }
   }
 }
